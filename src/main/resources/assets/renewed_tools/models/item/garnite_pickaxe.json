@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "renewed_tools:item/garnite_pickaxe"
+  }
+}

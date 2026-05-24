@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "renewed_tools:rustia/rustia" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "renewed_tools:rustia/rustia" }
+    ]
+  }
+}

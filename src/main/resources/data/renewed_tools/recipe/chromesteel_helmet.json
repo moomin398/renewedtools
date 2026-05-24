@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "I I"
+  ],
+  "key": {
+    "I": "renewed_tools:chromesteel_ingot"
+  },
+  "result": {
+    "id": "renewed_tools:chromesteel_helmet",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "renewed_tools:item/renewed_tools_guide"
+  }
+}

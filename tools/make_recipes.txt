@@ -1,0 +1,119 @@
+from pathlib import Path
+import json
+
+MODID = "renewed_tools"
+OUT_DIR = Path("src/main/resources/data") / MODID / "recipe"
+
+STICK = "minecraft:stick"
+
+MATERIALS = {
+    "rustia": f"{MODID}:rustia_ingot",
+    "chromesteel": f"{MODID}:chromesteel_ingot",
+    "luminite": f"{MODID}:luminite_ingot",
+}
+
+def write_json(path: Path, data: dict):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("wrote:", path.as_posix())
+
+def shaped(pattern: list[str], key: dict[str, str], result_id: str, count: int = 1) -> dict:
+    # ユーザー提示の形に合わせる
+    return {
+        "type": "minecraft:crafting_shaped",
+        "pattern": pattern,
+        "key": key,                # 例: "I": "minecraft:iron_ingot"
+        "result": {
+            "id": result_id,       # 例: "renewed_tools:rustia_sword"
+            "count": count
+        }
+    }
+
+def make_tool_recipes(mat: str, ingot: str):
+    key_tool = {
+        "I": ingot,
+        "S": STICK
+    }
+
+    recipes = {
+        f"{mat}_sword": shaped(
+            [" I ", " I ", " S "],
+            key_tool,
+            f"{MODID}:{mat}_sword"
+        ),
+        f"{mat}_pickaxe": shaped(
+            ["III", " S ", " S "],
+            key_tool,
+            f"{MODID}:{mat}_pickaxe"
+        ),
+        f"{mat}_axe": shaped(
+            ["II ", "IS ", " S "],
+            key_tool,
+            f"{MODID}:{mat}_axe"
+        ),
+        f"{mat}_shovel": shaped(
+            [" I ", " S ", " S "],
+            key_tool,
+            f"{MODID}:{mat}_shovel"
+        ),
+        f"{mat}_hoe": shaped(
+            ["II ", " S ", " S "],
+            key_tool,
+            f"{MODID}:{mat}_hoe"
+        ),
+    }
+
+    for rid, data in recipes.items():
+        write_json(OUT_DIR / f"{rid}.json", data)
+
+def make_armor_recipes(mat: str, ingot: str):
+    key_armor = {"I": ingot}
+
+    recipes = {
+        f"{mat}_helmet": shaped(
+            ["III", "I I"],
+            key_armor,
+            f"{MODID}:{mat}_helmet"
+        ),
+        f"{mat}_chestplate": shaped(
+            ["I I", "III", "III"],
+            key_armor,
+            f"{MODID}:{mat}_chestplate"
+        ),
+        f"{mat}_leggings": shaped(
+            ["III", "I I", "I I"],
+            key_armor,
+            f"{MODID}:{mat}_leggings"
+        ),
+        f"{mat}_boots": shaped(
+            ["I I", "I I"],
+            key_armor,
+            f"{MODID}:{mat}_boots"
+        ),
+    }
+
+    for rid, data in recipes.items():
+        write_json(OUT_DIR / f"{rid}.json", data)
+
+def make_machine_recipe():
+    # あなたの最新の形に合わせた圧縮成型機レシピ
+    data = shaped(
+        ["ISI", "SLS", "ISI"],
+        {
+            "I": "minecraft:iron_ingot",
+            "S": "minecraft:smooth_stone",
+            "L": "minecraft:lever"
+        },
+        f"{MODID}:compacting_molding_machine",
+        1
+    )
+    write_json(OUT_DIR / "compacting_molding_machine.json", data)
+
+if __name__ == "__main__":
+    for mat, ingot in MATERIALS.items():
+        make_tool_recipes(mat, ingot)
+        make_armor_recipes(mat, ingot)
+
+    make_machine_recipe()
+
+    print("\nDone. Output:", OUT_DIR.as_posix())

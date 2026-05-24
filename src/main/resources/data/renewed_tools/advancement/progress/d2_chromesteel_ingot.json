@@ -1,0 +1,20 @@
+{
+  "parent": "renewed_tools:progress/c_first_new_ingot",
+  "display": {
+    "icon": { "id": "renewed_tools:chromesteel_ingot" },
+    "title": { "translate": "advancement.renewed_tools.progress.d2_chromesteel_ingot.title" },
+    "description": { "translate": "advancement.renewed_tools.progress.d_common_2.desc" },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "got_chromesteel_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": [ "renewed_tools:chromesteel_ingot" ] }
+        ]
+      }
+    }
+  }
+}

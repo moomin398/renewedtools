@@ -1,0 +1,15 @@
+{
+  "display": {
+    "icon": { "id": "renewed_tools:rustia_ingot" },
+    "title": { "translate": "advancement.renewed_tools.progress.root.title" },
+    "description": { "translate": "advancement.renewed_tools.progress.root.desc" },
+    "background": "minecraft:block/netherite_block",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tick": { "trigger": "minecraft:tick" }
+  }
+}

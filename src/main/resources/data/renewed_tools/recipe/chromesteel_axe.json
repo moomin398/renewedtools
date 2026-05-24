@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "II ",
+    "IS ",
+    " S "
+  ],
+  "key": {
+    "I": "renewed_tools:chromesteel_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "renewed_tools:chromesteel_axe",
+    "count": 1
+  }
+}

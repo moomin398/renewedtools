@@ -1,0 +1,31 @@
+{
+  "parent": "renewed_tools:progress/root",
+  "display": {
+    "icon": {
+      "id": "renewed_tools:renewed_tools_guide"
+    },
+    "title": {
+      "translate": "advancements.renewed_tools.root.title"
+    },
+    "description": {
+      "translate": "advancements.renewed_tools.root.description"
+    },
+    "background": "minecraft:textures/block/deepslate.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "get_guide": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "renewed_tools:renewed_tools_guide"
+          }
+        ]
+      }
+    }
+  }
+}

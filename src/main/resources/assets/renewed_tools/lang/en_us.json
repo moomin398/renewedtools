@@ -1,0 +1,128 @@
+{
+  "itemGroup.renewed_tools.renewedtools_tab": "Renewed Tools(製作中)",
+
+  "item.renewed_tools.renewed_tools_guide": "ガイドブック",
+
+  "item.renewed_tools.rustia_sword": "ラスティアの剣",
+  "item.renewed_tools.rustia_pickaxe": "ラスティアのツルハシ",
+  "item.renewed_tools.rustia_axe": "ラスティアの斧",
+  "item.renewed_tools.rustia_shovel": "ラスティアのシャベル",
+  "item.renewed_tools.rustia_hoe": "ラスティアのクワ",
+
+  "item.renewed_tools.chromesteel_sword": "クロムスチールの剣",
+  "item.renewed_tools.chromesteel_pickaxe": "クロムスチールのツルハシ",
+  "item.renewed_tools.chromesteel_axe": "クロムスチールの斧",
+  "item.renewed_tools.chromesteel_shovel": "クロムスチールのシャベル",
+  "item.renewed_tools.chromesteel_hoe": "クロムスチールのクワ",
+
+  "item.renewed_tools.luminite_sword": "ルミナイトの剣",
+  "item.renewed_tools.luminite_pickaxe": "ルミナイトのツルハシ",
+  "item.renewed_tools.luminite_axe": "ルミナイトの斧",
+  "item.renewed_tools.luminite_shovel": "ルミナイトのシャベル",
+  "item.renewed_tools.luminite_hoe": "ルミナイトのクワ",
+
+  "item.renewed_tools.rustia_helmet": "ラスティアのヘルメット",
+  "item.renewed_tools.rustia_chestplate": "ラスティアのチェストプレート",
+  "item.renewed_tools.rustia_leggings": "ラスティアのレギンス",
+  "item.renewed_tools.rustia_boots": "ラスティアのブーツ",
+
+  "item.renewed_tools.chromesteel_helmet": "クロムスチールのヘルメット",
+  "item.renewed_tools.chromesteel_chestplate": "クロムスチールのチェストプレート",
+  "item.renewed_tools.chromesteel_leggings": "クロムスチールのレギンス",
+  "item.renewed_tools.chromesteel_boots": "クロムスチールのブーツ",
+
+  "item.renewed_tools.luminite_helmet": "ルミナイトのヘルメット",
+  "item.renewed_tools.luminite_chestplate": "ルミナイトのチェストプレート",
+  "item.renewed_tools.luminite_leggings": "ルミナイトのレギンス",
+  "item.renewed_tools.luminite_boots": "ルミナイトのブーツ",
+
+
+  "item.renewed_tools.deepslate_rustia_ore": "深層ラスティア鉱石",
+  "item.renewed_tools.deepslate_chromesteel_ore": "深層クロムスチール鉱石",
+  "item.renewed_tools.deepslate_luminite_ore": "深層ルミナイト鉱石",
+  "item.renewed_tools.rustia_ore": "ラスティア鉱石",
+  "item.renewed_tools.chromesteel_ore": "クロムスチール鉱石",
+  "item.renewed_tools.luminite_ore": "ルミナイト鉱石",
+  "item.renewed_tools.zenith_ore": "ゼニス鉱石",
+
+  "item.renewed_tools.compacting_molding_machine": "圧縮成型機",
+
+
+  "item.renewed_tools.raw_rustia": "ラスティアの原石",
+  "item.renewed_tools.raw_chromesteel": "クロムスチールの原石",
+  "item.renewed_tools.raw_luminite": "ルミナイトの原石",
+  "item.renewed_tools.raw_zenith": "ゼニスの原石",
+
+  "item.renewed_tools.rustia_ingot": "ラスティアインゴット",
+  "item.renewed_tools.chromesteel_ingot": "クロムスチールインゴット",
+  "item.renewed_tools.luminite_ingot": "ルミナイトインゴット",
+  "item.renewed_tools.gem_zenith": "ゼニスジェム",
+
+  "item.renewed_tools.garnite_ore": "ガルナイト鉱石",
+  "item.renewed_tools.endhite_ore": "エンダイト鉱石",
+
+  "item.renewed_tools.garnite_shard": "ガルナイトのかけら",
+  "item.renewed_tools.garnite_crystal": "ガルナイトクリスタル",
+  "item.renewed_tools.endhite_shard": "エンダイトのかけら",
+  "item.renewed_tools.endhite_crystal": "エンダイトクリスタル",
+  "item.renewed_tools.zenith_core": "ゼニスコア",
+
+  "item.renewed_tools.garnite_sword": "ガルナイトの剣",
+  "item.renewed_tools.garnite_pickaxe": "ガルナイトのツルハシ",
+  "item.renewed_tools.garnite_axe": "ガルナイトの斧",
+  "item.renewed_tools.garnite_shovel": "ガルナイトのシャベル",
+  "item.renewed_tools.garnite_hoe": "ガルナイトのクワ",
+
+  "item.renewed_tools.endhite_sword": "エンダイトの剣",
+  "item.renewed_tools.endhite_pickaxe": "エンダイトのツルハシ",
+  "item.renewed_tools.endhite_axe": "エンダイトの斧",
+  "item.renewed_tools.endhite_shovel": "エンダイトのシャベル",
+  "item.renewed_tools.endhite_hoe": "エンダイトのクワ",
+
+  "item.renewed_tools.garnite_helmet": "ガルナイトのヘルメット",
+  "item.renewed_tools.garnite_chestplate": "ガルナイトのチェストプレート",
+  "item.renewed_tools.garnite_leggings": "ガルナイトのレギンス",
+  "item.renewed_tools.garnite_boots": "ガルナイトのブーツ",
+
+  "item.renewed_tools.endhite_helmet": "エンダイトのヘルメット",
+  "item.renewed_tools.endhite_chestplate": "エンダイトのチェストプレート",
+  "item.renewed_tools.endhite_leggings": "エンダイトのレギンス",
+  "item.renewed_tools.endhite_boots": "エンダイトのブーツ",
+
+
+
+
+  "creative_tab.renewed_tools.main": "Renewed Tools(製作中)",
+
+  "advancement.renewed_tools.progress.root.title": "Renewed Tools(製作中)",
+  "advancement.renewed_tools.progress.root.desc": "新しい世界の始まり",
+
+  "advancements.renewed_tools.a1_create_guidebook.desc": "ガイドブックをクラフトする",
+  "advancements.renewed_tools.a1_create_guidebook.title": "ガイドブックをクラフトする",
+
+  "advancement.renewed_tools.progress.a_get_raw_rustia.title": "新鉱石の発見！",
+  "advancement.renewed_tools.progress.a_get_raw_rustia.desc": "ラスティアの原石を入手しよう！",
+
+  "advancement.renewed_tools.progress.b_craft_machine.title": "圧縮成型の第一歩！",
+  "advancement.renewed_tools.progress.b_craft_machine.desc": "圧縮成型機を作ろう！",
+
+  "advancement.renewed_tools.progress.c_first_new_ingot.title": "初めての新インゴット！",
+  "advancement.renewed_tools.progress.c_first_new_ingot.desc": "圧縮成型機でインゴットを生成しよう！",
+
+  "advancement.renewed_tools.progress.d_common_2.desc": "クロムスチールインゴットを生成した！",
+  "advancement.renewed_tools.progress.d_common_3.desc": "ルミナイトインゴットを生成した！",
+  "advancement.renewed_tools.progress.d_common_4.desc": "ゼニスジェムを生成した！",
+
+  "advancement.renewed_tools.progress.d2_chromesteel_ingot.title": "合金の気配",
+  "advancement.renewed_tools.progress.d3_luminite_ingot.title": "ルミナイトの生成",
+  "advancement.renewed_tools.progress.d4_gem_zenith.title": "頂の宝石",
+
+  "advancement.renewed_tools.progress1.root.title": "新たな冒険",
+  "advancement.renewed_tools.progress1.root.desc": "ゼニスジェムを入手した！",
+  "advancement.renewed_tools.progress1.encient_boot.title": "深海の禁制品",
+  "advancement.renewed_tools.progress1.encient_boot.desc": "変わった長靴を釣り上げた！！！"
+}
+
+
+
+

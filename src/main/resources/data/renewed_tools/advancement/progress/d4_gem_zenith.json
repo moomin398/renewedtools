@@ -1,0 +1,21 @@
+{
+  "parent": "renewed_tools:progress/d3_luminite_ingot",
+  "display": {
+    "icon": { "id": "renewed_tools:gem_zenith" },
+    "title": { "translate": "advancement.renewed_tools.progress.d4_gem_zenith.title" },
+    "description": { "translate": "advancement.renewed_tools.progress.d_common_4.desc" },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "criteria": {
+    "got_gem_zenith": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": [ "renewed_tools:gem_zenith" ] }
+        ]
+      }
+    }
+  }
+}

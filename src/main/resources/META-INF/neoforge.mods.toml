@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="renewed_tools"
+version="1.0.0"
+displayName="Renewed Tools"
+authors="YourName"
+description='''
+Vanillaツールをリニューアルし、新しい鉱石とツールの進行を追加します。
+'''
+
+[[dependencies.renewed_tools]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.10,1.22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.renewed_tools]]
+modId="neoforge"
+type="required"
+versionRange="[21.10.63,)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "renewed_tools:garnite/garnite" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "renewed_tools:garnite/garnite" }
+    ]
+  }
+}

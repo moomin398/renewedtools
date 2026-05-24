@@ -1,0 +1,18 @@
+{
+  "itemGroup.renewed_tools.renewedtools_tab": "Renewed Tools",
+
+  "block.renewed_tools.rustia_ore": "Rustia Ore",
+  "block.renewed_tools.chromesteel_ore": "Chromesteel Ore",
+  "block.renewed_tools.luminite_ore": "Luminite Ore",
+  "block.renewed_tools.zenith_ore": "Zenith Ore",
+
+  "item.renewed_tools.raw_rustia": "Raw Rustia",
+  "item.renewed_tools.raw_chromesteel": "Raw Chromesteel",
+  "item.renewed_tools.raw_luminite": "Raw Luminite",
+  "item.renewed_tools.raw_zenith": "Raw Zenith",
+
+  "item.renewed_tools.rustia_ingot": "Rustia Ingot",
+  "item.renewed_tools.chromesteel_ingot": "Chromesteel Ingot",
+  "item.renewed_tools.luminite_ingot": "Luminite Ingot",
+  "item.renewed_tools.gem_zenith": "Zenith Gem"
+}

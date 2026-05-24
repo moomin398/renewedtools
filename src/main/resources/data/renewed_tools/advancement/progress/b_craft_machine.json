@@ -1,0 +1,20 @@
+{
+  "parent": "renewed_tools:progress/root",
+  "display": {
+    "icon": { "id": "renewed_tools:compacting_molding_machine" },
+    "title": { "translate": "advancement.renewed_tools.progress.b_craft_machine.title" },
+    "description": { "translate": "advancement.renewed_tools.progress.b_craft_machine.desc" },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_machine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": [ "renewed_tools:compacting_molding_machine" ] }
+        ]
+      }
+    }
+  }
+}

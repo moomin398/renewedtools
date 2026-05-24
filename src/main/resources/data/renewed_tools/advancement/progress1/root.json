@@ -1,0 +1,15 @@
+{
+  "display": {
+    "icon": { "id": "renewed_tools:gem_zenith" },
+    "title": { "translate": "advancement.renewed_tools.progress1.root.title" },
+    "description": { "translate": "advancement.renewed_tools.progress1.root.desc" },
+    "background": "renewed_tools:block/asphalt_plain",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tick": { "trigger": "minecraft:tick" }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I I",
+    "I I"
+  ],
+  "key": {
+    "I": "renewed_tools:luminite_ingot"
+  },
+  "result": {
+    "id": "renewed_tools:luminite_boots",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "renewed_tools:progress/b_craft_machine",
+  "display": {
+    "icon": { "id": "renewed_tools:rustia_ingot" },
+    "title": { "translate": "advancement.renewed_tools.progress.c_first_new_ingot.title" },
+    "description": { "translate": "advancement.renewed_tools.progress.c_first_new_ingot.desc" },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "got_any_new_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": [ "renewed_tools:rustia_ingot" ] },
+          { "items": [ "renewed_tools:chromesteel_ingot" ] },
+          { "items": [ "renewed_tools:luminite_ingot" ] },
+          { "items": [ "renewed_tools:gem_zenith" ] }
+        ]
+      }
+    }
+  }
+}

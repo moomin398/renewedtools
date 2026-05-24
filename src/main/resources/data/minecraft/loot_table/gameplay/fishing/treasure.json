@@ -1,0 +1,85 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:name_tag", "weight": 50 },
+
+        { "type": "minecraft:item", "name": "minecraft:saddle", "weight": 50 },
+
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nautilus_shell",
+          "weight": 50
+        },
+
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "weight": 50,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": { "type": "minecraft:uniform", "min": 0.0, "max": 0.25 }
+            },
+            { "function": "minecraft:enchant_randomly" }
+          ]
+        },
+
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:fishing_rod",
+          "weight": 50,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": { "type": "minecraft:uniform", "min": 0.0, "max": 0.25 }
+            },
+            { "function": "minecraft:enchant_randomly" }
+          ]
+        },
+
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book",
+          "weight": 50,
+          "functions": [
+            { "function": "minecraft:enchant_randomly" }
+          ]
+        },
+
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_boots",
+          "weight": 1000000,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": { "type": "minecraft:uniform", "min": 0.0, "max": 0.25 }
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "dyed_color": 16776960
+              }
+            },
+            {
+              "function": "minecraft:set_enchantments",
+              "add": false,
+              "enchantments": {
+                "minecraft:protection": 10,
+                "minecraft:depth_strider": 5,
+                "minecraft:unbreaking": 5,
+                "minecraft:feather_falling": 5,
+                "minecraft:vanishing_curse": 1,
+                "minecraft:binding_curse": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "minecraft:gameplay/fishing/treasure"
+}

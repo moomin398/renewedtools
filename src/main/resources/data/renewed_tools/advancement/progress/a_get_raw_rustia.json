@@ -1,0 +1,20 @@
+{
+  "parent": "renewed_tools:progress/root",
+  "display": {
+    "icon": { "id": "renewed_tools:raw_rustia" },
+    "title": { "translate": "advancement.renewed_tools.progress.a_get_raw_rustia.title" },
+    "description": { "translate": "advancement.renewed_tools.progress.a_get_raw_rustia.desc" },
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_raw_rustia": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": [ "renewed_tools:raw_rustia" ] }
+        ]
+      }
+    }
+  }
+}

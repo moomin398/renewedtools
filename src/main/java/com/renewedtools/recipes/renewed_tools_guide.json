@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:book",
+    "renewed_tools:rustia_ingot"
+  ],
+  "result": {
+    "id": "renewed_tools:renewed_tools_guide",
+    "count": 1
+  }
+}

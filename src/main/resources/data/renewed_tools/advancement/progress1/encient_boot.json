@@ -1,0 +1,32 @@
+{
+  "parent": "renewed_tools:progress1/root",
+  "display": {
+    "icon": { "id": "minecraft:leather_boots" },
+    "title": { "translate": "advancement.renewed_tools.progress1.encient_boot.title" },
+    "description": { "translate": "advancement.renewed_tools.progress1.encient_boot.desc" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "catch_encient_boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "item": {
+          "items": "minecraft:leather_boots",
+          "predicates": {
+            "minecraft:enchantments": [
+              { "enchantments": "minecraft:protection", "levels": { "min": 10 } },
+              { "enchantments": "minecraft:depth_strider", "levels": { "min": 5 } },
+              { "enchantments": "minecraft:unbreaking", "levels": { "min": 5 } },
+              { "enchantments": "minecraft:feather_falling", "levels": { "min": 5 } },
+              { "enchantments": "minecraft:vanishing_curse", "levels": { "min": 1 } },
+              { "enchantments": "minecraft:binding_curse", "levels": { "min": 1 } }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

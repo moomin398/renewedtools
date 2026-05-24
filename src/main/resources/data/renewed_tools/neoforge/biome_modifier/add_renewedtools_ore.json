@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "renewed_tools:rustia_ore",
+    "renewed_tools:chromesteel_ore",
+    "renewed_tools:luminite_ore",
+    "renewed_tools:zenith_ore"
+  ],
+  "step": "underground_ores"
+}
